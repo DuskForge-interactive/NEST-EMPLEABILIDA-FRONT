@@ -1,0 +1,6 @@
+
+> empleabilidad-frontend@0.1.0 build
+> tsc -b && vite build
+
+tsconfig.node.json(4,15): error TS5110: Option 'module' must be set to 'NodeNext' when option 'moduleResolution' is set to 'NodeNext'.
+tsconfig.json(16,15): error TS5110: Option 'module' must be set to 'NodeNext' when option 'moduleResolution' is set to 'NodeNext'.
